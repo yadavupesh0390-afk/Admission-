@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education Institute</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+body {margin:0;font-family:'Poppins',sans-serif;background:#f4f6f9;}
+
+/* TOP BAR */
+.topbar {
+background:#0a1f44;
+color:#fff;
+padding:8px;
+text-align:center;
+font-size:14px;
+}
+
+/* ENQUIRY */
+.enquiry {
+color:red;
+font-weight:bold;
+text-align:center;
+padding:10px;
+font-size:18px;
+background:#fff;
+}
+
+/* HEADER */
+.header {
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 20px;
+background:#fff;
+}
+.logo {font-weight:bold;font-size:20px;}
+
+/* SLIDER */
+.slider img {
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+/* SECTION */
+.section {
+padding:20px;
+max-width:1100px;
+margin:auto;
+}
+.section h2 {margin-bottom:10px;}
+
+/* COURSE CARD */
+.cards {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.card {
+background:#fff;
+padding:10px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+.card img {width:100%;border-radius:10px;}
+.card h3 {margin:10px 0 5px;}
+
+.btn {
+color:#007bff;
+text-decoration:none;
+}
+
+/* ABOUT */
+.about {
+background:#fff;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* NEWS SCROLL */
+.news-box {
+height:150px;
+overflow:hidden;
+background:#fff;
+padding:10px;
+border-radius:10px;
+}
+
+.news-scroll {
+animation:scrollUp 10s linear infinite;
+}
+
+@keyframes scrollUp {
+0% {transform:translateY(100%);}
+100% {transform:translateY(-100%);}
+}
+
+/* WHATSAPP */
+.whatsapp {
+position:fixed;
+right:15px;
+bottom:80px;
+background:#25D366;
+color:#fff;
+padding:12px;
+border-radius:50%;
+text-decoration:none;
+}
+
+/* QUICK ENQUIRY */
+.quick {
+position:fixed;
+right:0;
+top:50%;
+background:#ff9800;
+color:#fff;
+padding:15px;
+writing-mode:vertical-rl;
+transform:rotate(180deg);
+}
+
+/* FOOTER */
+footer {
+background:#0a1f44;
+color:#fff;
+text-align:center;
+padding:20px;
+margin-top:20px;
+}
+  .slider {
+overflow:hidden;
+position:relative;
+}
+
+.slides {
+display:flex;
+width:300%;
+animation:slide 9s infinite;
+}
+
+.slides img {
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+/* ANIMATION */
+@keyframes slide {
+0% {margin-left:0;}
+33% {margin-left:-100%;}
+66% {margin-left:-200%;}
+100% {margin-left:0;}
+}
+  .whatsapp {
+position:fixed;
+right:15px;
+bottom:20px;
+background:#25D366;
+color:#fff;
+padding:14px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+  .card {
+background:linear-gradient(135deg,#ffffff,#f1f1f1);
+padding:15px;
+border-radius:15px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover {
+transform:translateY(-8px);
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+width:100%;
+border-radius:10px;
+}
+
+.btn {
+background:linear-gradient(45deg,#ff9800,#ff5722);
+color:#fff;
+padding:8px 15px;
+border:none;
+border-radius:20px;
+cursor:pointer;
+margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+📧 info@gmail.com | 📞 +91 7462921295
+</div>
+
+
+<div class="header">
+<div class="logo">Education Institute</div>
+</div>
+<div class="slider">
+  <div class="slides">
+
+    <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b">
+    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+    <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0">
+
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="section">
+<h2>About Us</h2>
+<div class="about">
+<p>Unique Education Institute is a certified consultancy providing admission guidance in top universities. We offer regular, distance and online courses with full support.</p>
+</div>
+</div>
+
+
+<!-- BUTTON -->
+<div class="section">
+<button style="background:red;color:#fff;padding:10px;border:none;border-radius:5px;width:100%;">
+Click here for more courses
+</button>
+</div>
+
+
+<div class="section">
+<h2 style="text-align:center;">Our Courses</h2>
+
+<div class="cards">
+
+<!-- COURSE 1 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f">
+<h3>LLB</h3>
+<p>3 Year | ₹41950</p>
+<button class="btn" onclick="openModal('LLB', '3 Year Course, Eligibility: Graduation, Admission Direct')">View Details</button>
+</div>
+
+<!-- COURSE 2 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555374018-13a8994ab246">
+<h3>BA-LLB</h3>
+<p>5 Year | ₹75000</p>
+<button class="btn" onclick="openModal('BA-LLB', '5 Year Integrated Course, After 12th')">View Details</button>
+</div>
+
+<!-- COURSE 3 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40">
+<h3>MBA</h3>
+<p>2 Year</p>
+<button class="btn" onclick="openModal('MBA', '2 Year Course, Eligibility: Graduation')">View Details</button>
+</div>
+
+<!-- COURSE 4 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581091012184-5c2d2c3d7c5f">
+<h3>B.Ed</h3>
+<p>2 Year</p>
+<button class="btn" onclick="openModal('B.Ed', '2 Year Course, Eligibility: Graduation')">View Details</button>
+</div>
+
+<!-- MORE COURSES -->
+<div class="card">
+<h3>BCA / MCA</h3>
+<p>Computer Courses</p>
+<button class="btn" onclick="openModal('BCA/MCA', 'IT Courses, Duration 3-2 Year')">View Details</button>
+</div>
+
+<div class="card">
+<h3>BA / B.COM / B.SC</h3>
+<p>Graduation Courses</p>
+<button class="btn" onclick="openModal('Graduation', 'Regular & Distance Courses Available')">View Details</button>
+</div>
+
+</div>
+</div>
+  <!-- NEWS -->
+<div class="section">
+<h2>Latest News & Event</h2>
+
+<div class="news-box">
+<div class="news-scroll">
+<p>New batches start for CA, CS, CMA foundation...</p>
+<p>Admission open for B.COM, BA, B.SC...</p>
+<p>Limited seats available – Apply now!</p>
+<p>Scholarship available for selected students</p>
+</div>
+</div>
+</div>
+<div class="section">
+<h2 style="text-align:center;">Admission Payment</h2>
+
+<div style="
+max-width:350px;
+margin:auto;
+background:#fff;
+padding:20px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+text-align:center;
+">
+
+<h3>Scan & Pay</h3>
+
+<img src="Q.png" width="200" style="margin:10px 0;">
+
+<p>UPI ID: yourname@upi</p>
+
+<p style="color:green;font-weight:bold;">✔ Secure Payment</p>
+
+<a href="https://wa.me/917462921295" 
+style="display:block;margin-top:10px;background:#25D366;color:#fff;padding:10px;border-radius:8px;text-decoration:none;">
+Send Payment Screenshot
+</a>
+
+</div>
+</div>
+  <div class="section">
+<h2 style="text-align:center;">Our Location</h2>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;">
+
+<!-- MAP -->
+<iframe 
+src="https://www.google.com/maps?q=Varanasi&output=embed"
+width="100%" height="300" style="border:0;border-radius:10px;">
+</iframe>
+
+<!-- ADDRESS -->
+<div>
+<h3>ABC Education Consultancy</h3>
+
+<p>📍 Address: Near XYZ College, Main Road, Varanasi, Uttar Pradesh - 221001</p>
+
+<p>📞 Phone: +91-9876543210</p>
+
+<p>📧 Email: info@gmail.com</p>
+
+<p style="color:green;font-weight:bold;">✔ Visit Our Office for Direct Admission</p>
+
+<a href="https://www.google.com/maps?q=Varanasi" target="_blank"
+style="display:inline-block;margin-top:10px;background:#ff9800;color:#fff;padding:10px;border-radius:8px;text-decoration:none;">
+Get Direction
+</a>
+
+</div>
+
+</div>
+</div>
+  <!-- MODAL -->
+<div id="modal" style="
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+justify-content:center;
+align-items:center;
+z-index:999;
+">
+
+<div style="
+background:#fff;
+padding:20px;
+border-radius:10px;
+width:300px;
+text-align:center;
+">
+
+<h3 id="courseTitle"></h3>
+<p id="courseDesc"></p>
+
+<button onclick="closeModal()" class="btn">Close</button>
+
+</div>
+</div>
+<footer>
+<p>© 2026 Unique Education Institute | All Rights Reserved</p>
+</footer>
+
+<a href="https://wa.me/917462921295" class="whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+  <script>
+function openModal(title, desc){
+document.getElementById("modal").style.display="flex";
+document.getElementById("courseTitle").innerText=title;
+document.getElementById("courseDesc").innerText=desc;
+}
+
+function closeModal(){
+document.getElementById("modal").style.display="none";
+}
+</script>
+</body>
+</html>
